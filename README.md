@@ -2,3 +2,4 @@
 Defined project objectives.
 Added team information.
 Started development.
+Added progress tracking details.
